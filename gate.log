@@ -1,0 +1,128 @@
+ROOTGATE camel-3d msrv=1.70.0 feat=none src=/home/proart/tmp/wt-grok8-camel3d/breakthroughs/rnd/camel-3d-spike
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+9f654b48dfa86678ecdb99c08b0dd9aafdaf410f5a0fee413159c528fe804f0e  PRE-REGISTRATION.md
+=== stable_test
+   Compiling camel-3d v0.1.0 (/home/proart/tmp/rootgate/camel-3d)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.69s
+     Running unittests src/lib.rs (target/debug/deps/camel_3d-2209b47fdd89e25b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/baseline_agreement.rs (target/debug/deps/baseline_agreement-b8394a4581238df8)
+
+running 2 tests
+test baseline_known_signs ... ok
+test k3_baseline_agreement_stage2 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.05s
+
+     Running tests/candidate_kills.rs (target/debug/deps/candidate_kills-a9ce43e0f9e34199)
+
+running 2 tests
+test k1_k2_stage1_denominators ... ok
+test k1_k2_stage2_denominators ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.47s
+
+     Running tests/filter_diff_rounding.rs (target/debug/deps/filter_diff_rounding-e8aaa08a9e3f47aa)
+
+running 1 test
+test k5_filter_certified_signs_match_exact ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/pred_tests.rs (target/debug/deps/pred_tests-7b81090f232e950d)
+
+running 5 tests
+test known_signs ... ok
+test overflow_is_typed_and_filter_is_skipped ... ok
+test near_coplanar_within_one_micro_unit ... ok
+test golden_census_pins ... ok
+test census_report ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+     Running tests/timing_golden.rs (target/debug/deps/timing_golden-e7a574dbef8b19c0)
+
+running 1 test
+test golden_stage2_counts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.03s
+
+   Doc-tests camel_3d
+
+running 1 test
+test src/lib.rs - (line 15) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.62s
+
+stable_test_EXIT=0
+=== msrv_test
+   Compiling camel-3d v0.1.0 (/home/proart/tmp/rootgate/camel-3d)
+    Finished test [unoptimized + debuginfo] target(s) in 10.84s
+     Running unittests src/lib.rs (target/debug/deps/camel_3d-fe75b99003ea5479)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/baseline_agreement.rs (target/debug/deps/baseline_agreement-a4be7ffa7d7fec8a)
+
+running 2 tests
+test baseline_known_signs ... ok
+test k3_baseline_agreement_stage2 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.90s
+
+     Running tests/candidate_kills.rs (target/debug/deps/candidate_kills-4604b5be71dc1ce2)
+
+running 2 tests
+test k1_k2_stage1_denominators ... ok
+test k1_k2_stage2_denominators ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.45s
+
+     Running tests/filter_diff_rounding.rs (target/debug/deps/filter_diff_rounding-99e1f8e8b81f4879)
+
+running 1 test
+test k5_filter_certified_signs_match_exact ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/pred_tests.rs (target/debug/deps/pred_tests-5a08f0257d2dc055)
+
+running 5 tests
+test overflow_is_typed_and_filter_is_skipped ... ok
+test near_coplanar_within_one_micro_unit ... ok
+test known_signs ... ok
+test census_report ... ok
+test golden_census_pins ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/timing_golden.rs (target/debug/deps/timing_golden-d7a78def7c19085e)
+
+running 1 test
+test golden_stage2_counts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.32s
+
+   Doc-tests camel-3d
+
+running 1 test
+test src/lib.rs - (line 15) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking camel-3d v0.1.0 (/home/proart/tmp/rootgate/camel-3d)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.41s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY camel-3d feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0
